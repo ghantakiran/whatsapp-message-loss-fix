@@ -1,0 +1,25 @@
+{
+  "name": "ycchallenge",
+  "version": "1.0.0",
+  "description": "WhatsApp Message Loss Fix Demo - Encryption Renegotiation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/demo.ts",
+    "test": "vitest"
+  },
+  "keywords": ["whatsapp", "encryption", "signal-protocol", "dedupe"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "libsignal": "^2.0.1",
+    "nanoid": "^5.1.6"
+  }
+}
